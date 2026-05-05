@@ -392,6 +392,91 @@
         text-align:left;
       }
     }
+/* FIX MOBILE GENERALE */
+@media(max-width:768px){
+
+  body {
+    overflow-x: hidden;
+  }
+
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 14px 16px;
+    gap: 12px;
+  }
+
+  .nav {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .nav a {
+    margin-left: 0;
+    background: #eef5ff;
+    padding: 11px;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 13px;
+  }
+
+  .hero {
+    padding: 42px 20px;
+    min-height: auto;
+  }
+
+  .hero h1 {
+    font-size: 32px !important;
+    line-height: 1.12;
+  }
+
+  .hero p {
+    font-size: 16px !important;
+    line-height: 1.55;
+  }
+
+  .section {
+    max-width: 100%;
+    margin: 45px auto;
+    padding: 0 16px;
+  }
+
+  .service-grid,
+  .service-row,
+  .trust-grid,
+  .process-grid,
+  .info-grid,
+  .footer-container,
+  .clienti,
+  .servizi {
+    grid-template-columns: 1fr !important;
+  }
+
+  .card,
+  .service-card,
+  .equipment-card,
+  .trust-box,
+  .process-box,
+  .info-box,
+  .servizio {
+    width: 100%;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  footer {
+    padding: 34px 22px 18px;
+  }
+
+  .footer-bottom {
+    text-align: left;
+  }
+}
   </style>
 </head>
 
