@@ -1,4 +1,3 @@
 # nicolettiservice.nf
-Titolo : nicolettiservice.nf
-descrizione: elenco servizi 
-             Nicoletti Service snc
+Titolo : nicolettiservice-nf.it
+descrizione: HomePage Nicoletti Service snc
