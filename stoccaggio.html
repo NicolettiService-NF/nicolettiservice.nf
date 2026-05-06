@@ -477,6 +477,58 @@
     text-align: left;
   }
 }
+.azienda-row {
+  display: grid;
+  grid-template-columns: 0.8fr 1.6fr;
+  gap: 28px;
+  align-items: center;
+}
+
+.azienda-text h2 {
+  margin: 0 0 18px;
+  font-size: 32px;
+  color: var(--dark);
+}
+
+.azienda-text h2 span {
+  color: var(--blue);
+}
+
+.azienda-text p {
+  margin: 0;
+  color: var(--text);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.azienda-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.azienda-gallery img {
+  width: 100%;
+  height: 145px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(13,52,92,.14);
+}
+
+/* MOBILE */
+@media(max-width:768px) {
+  .azienda-row {
+    grid-template-columns: 1fr;
+  }
+
+  .azienda-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .azienda-gallery img {
+    height: 220px;
+  }
+}
   </style>
 </head>
 
@@ -591,6 +643,27 @@
     </div>
 
     <img src="images/MAG1.png" alt="Area di stoccaggio">
+  </div>
+</section>
+
+<section class="section">
+  <div class="azienda-row">
+
+    <div class="azienda-text">
+      <h2>La nostra <span>azienda</span></h2>
+      <p>
+        Operiamo in una struttura organizzata e funzionale situata a Modugno,
+        progettata per garantire sicurezza, efficienza e continuità operativa
+        nella gestione delle attrezzature.
+      </p>
+    </div>
+
+    <div class="azienda-gallery">
+      <img src="images/UFFICIO.png" alt="Ufficio Nicoletti Service">
+      <img src="images/UFFICIO_1.png" alt="Area operativa Nicoletti Service">
+      <img src="images/MAG0.png" alt="Magazzino Nicoletti Service">
+    </div>
+
   </div>
 </section>
 <section class="section">
